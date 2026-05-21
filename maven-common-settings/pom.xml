@@ -15,7 +15,7 @@
         <slf4j.version>1.7.8</slf4j.version>
         <log4j.version>2.1</log4j.version>
         <guava.version>18.0</guava.version>
-        <jackson.version>2.5.3</jackson.version>
+        <jackson.version>2.12.7.1</jackson.version>
         <lombok.version>1.16.4</lombok.version>
         <maven.compiler.plugin.version>3.2</maven.compiler.plugin.version>
         <jdk.version>1.8</jdk.version>
